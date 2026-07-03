@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyderabad Home Sales & Rentals Properties</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#111;
+padding:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+nav h2{
+color:#fff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url('https://images.unsplash.com/photo-1560518883-ce09059eeffa');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#e63946;
+padding:15px 30px;
+border-radius:30px;
+color:white;
+text-decoration:none;
+}
+
+section{
+padding:90px 10%;
+}
+
+.heading{
+text-align:center;
+font-size:40px;
+color:#e63946;
+margin-bottom:40px;
+}
+
+.about p{
+font-size:18px;
+line-height:1.8;
+text-align:center;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#e63946;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+border-radius:20px;
+object-fit:cover;
+}
+
+.contact{
+background:#111;
+color:white;
+text-align:center;
+}
+
+.contact p{
+margin:15px;
+font-size:18px;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Hyderabad Homes</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div>
+<h1>Hyderabad Home Sales & Rentals</h1>
+<p>Text Us and Take Rest. We Will Take Care of the Rest.</p>
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</div>
+
+<section id="about">
+<h2 class="heading">About Us</h2>
+
+<div class="about">
+<p>
+Hyderabad Home Sales & Rentals Properties is a trusted real estate consultancy
+providing the best property solutions in Hyderabad.
+We deal in buying, selling, renting and plot deals with complete support and transparency.
+</p>
+
+<br>
+
+<p><b>Founder:</b> G. Saisashank Goud</p>
+<p><b>Experience:</b> 5+ Years</p>
+</div>
+</section>
+
+<section id="services">
+<h2 class="heading">Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Property Buying & Selling</h3>
+<p>Best residential and commercial properties.</p>
+</div>
+
+<div class="card">
+<h3>Rental Homes</h3>
+<p>1BHK, 2BHK, 3BHK and 4BHK Homes.</p>
+</div>
+
+<div class="card">
+<h3>Gated Communities</h3>
+<p>Premium gated and semi-gated properties.</p>
+</div>
+
+<div class="card">
+<h3>Rental Shops & Plots</h3>
+<p>Commercial spaces and plot deals.</p>
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="heading">Featured Properties</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="heading" style="color:white;">Contact Us</h2>
+
+<p><b>Name:</b> G. Saisashank Goud</p>
+<p><b>Location:</b> Hyderabad, KPHB, Kukatpally</p>
+<p><b>Mobile:</b> +91 89777 76204</p>
+<p><b>Email:</b> hyderabadhomes777@gmail.com</p>
+</section>
+
+<footer>
+© 2026 Hyderabad Home Sales & Rentals Properties
+</footer>
+
+</body>
+</html>
